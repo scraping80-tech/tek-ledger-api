@@ -7,3 +7,5 @@ Last quarter a support token was pushed straight to this repository and lived in
 - `app/ledger.py`: entries and balances.
 - `tests/`: pytest.
 - `tests/fixtures/`: the fake support token the tests read (safe by design).
+
+# Added the protection to support the security scan in the PRs and protected main branch
